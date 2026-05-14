@@ -18,7 +18,7 @@ st.set_page_config(
 
 def load_data():
 
-    raw_df = pd.read_excel(r"D:\Khushali\KS\Project\Cloud Kitchen Dashboard\data\Kittchen PNL Data.xlsx", header=None)
+    raw_df = pd.read_excel("Kittchen PNL Data.xlsx",header=None)
 
     raw_df.columns = raw_df.iloc[1]
     raw_df = raw_df[2:].reset_index(drop=True)
